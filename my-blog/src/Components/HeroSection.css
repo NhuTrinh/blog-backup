@@ -1,0 +1,35 @@
+.hero-wrapper a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero-wrapper a:hover {
+  opacity: 0.6;
+}
+
+.hero-logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logo-title {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  padding: 10px 25px;
+  border: 3px solid #000;
+  display: inline-block;
+}
+
+.hero-img {
+  width: 100vw; /* 100% chiều ngang viewport */
+  height: 80vh;  /* chiều cao 60% viewport height */
+  object-fit: cover;
+}
+
+.section-title {
+  letter-spacing: 3px;
+  font-weight: 600;
+}

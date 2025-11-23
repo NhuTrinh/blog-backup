@@ -1,0 +1,49 @@
+/* Banner */
+.login-banner {
+  background-image: url('../assest/banner_login.jpg'); /* thay bằng ảnh banner của bạn */
+  background-size: cover;
+  height: 50vh;
+  background-position: center;
+  color: rgb(17, 182, 17);
+  padding: 60px 0;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+.login-banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.login-banner p {
+  font-size: 1.2rem;
+}
+
+/* Form */
+.login-form {
+  max-width: 400px;
+  margin: -50px auto 50px; /* kéo lên sát banner */
+  background-color: #fff;
+}
+
+/* Input icon */
+.input-icon {
+  position: absolute;
+  top: 38px;
+  left: 15px;
+  color: green;
+  font-size: 1.1rem;
+}
+
+.form-control.ps-5 {
+  padding-left: 2.5rem !important;
+}
+
+/* Button */
+.btn-warning {
+  background-color: rgb(73, 189, 73);
+  border: none;
+}
+
+.btn-warning:hover {
+  background-color: green;
+}

@@ -1,0 +1,79 @@
+.footer-wrapper {
+  background-color: #f8f9fa; /* nền sáng nhẹ */
+  padding-top: 40px;
+  padding-bottom: 40px;
+  color: #333;
+  font-family: 'Arial', sans-serif;
+}
+
+/* All Posts button */
+.footer-wrapper .btn-dark {
+  background-color: #343a40;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+.footer-wrapper .btn-dark:hover {
+  background-color: #d63384; /* hồng nổi bật */
+}
+
+/* About + Cookbook Section */
+.footer-wrapper h4 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.footer-wrapper a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #d63384;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-wrapper a:hover {
+  color: #343a40;
+}
+
+/* Images in footer */
+.footer-wrapper img {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Subscribe Form */
+.footer-wrapper form {
+  max-width: 500px;
+}
+
+.footer-wrapper .form-control {
+  border-radius: 0;
+  padding: 10px 15px;
+  font-size: 0.95rem;
+}
+
+.footer-wrapper .form-check-label {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.footer-wrapper .btn-dark.w-100 {
+  padding: 10px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-wrapper form {
+    width: 100%;
+  }
+
+  .footer-wrapper .row {
+    flex-direction: column;
+  }
+
+  .footer-wrapper .col-md-4 {
+    margin-bottom: 25px;
+  }
+}

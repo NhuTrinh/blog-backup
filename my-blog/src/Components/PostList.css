@@ -1,0 +1,70 @@
+/* Container padding */
+.container {
+  max-width: 960px;
+}
+
+/* Mỗi bài post */
+.post-item {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.post-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Hình ảnh bài post */
+.post-img {
+  border-radius: 8px;
+  object-fit: cover;
+  height: 250px;
+  transition: transform 0.3s;
+}
+
+.post-img:hover {
+  transform: scale(1.05);
+}
+
+/* Tiêu đề bài viết */
+.post-title {
+  font-weight: 600;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.post-title:hover {
+  color: #d63384; /* Màu hồng nổi bật */
+  cursor: pointer;
+}
+
+/* Trích dẫn nội dung */
+.post-excerpt {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Metadata nhỏ */
+.text-muted {
+  font-size: 0.875rem;
+}
+
+/* Thống kê views/likes */
+.post-item .d-flex span {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 768px) {
+  .post-item {
+    flex-direction: column;
+  }
+
+  .post-img {
+    height: 200px;
+    margin-bottom: 15px;
+  }
+}

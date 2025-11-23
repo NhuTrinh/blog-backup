@@ -1,0 +1,32 @@
+.create-post-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Card nổi glassmorphism */    
+.create-post-card {
+  width: 100%;
+  max-width: 600px;
+
+  background: rgba(255, 255, 255, 0.75);
+  padding: 40px 35px;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Input đẹp hơn */
+.create-post-card input,
+.create-post-card textarea {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 10px;
+}
